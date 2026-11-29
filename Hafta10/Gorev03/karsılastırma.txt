@@ -1,0 +1,7 @@
+Üç yöntemin karşılaştırması
+Özellik			SAD		SSD	         ZNCC
+Hesaplama		Mutlak fark	Farkın karesi	Korelasyon
+En iyi sonuç		Minimum		Minimum  	Maksimum korelasyon
+Hız			Hızlı		Hızlı		Daha yavaş
+Gürültüye dayanıklılık	Orta		Düşük	        Duruma bağlı
+Parlaklık değişimi	Hassas		Hassas	        Daha dayanıklı
